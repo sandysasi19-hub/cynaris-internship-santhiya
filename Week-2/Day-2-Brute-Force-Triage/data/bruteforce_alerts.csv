@@ -1,0 +1,17 @@
+timestamp,username,event_id,source_ip,status,description
+2026-12-25 09:00:00,admin,4625,198.51.100.25,Failed,Invalid password
+2026-12-25 09:01:00,admin,4625,198.51.100.25,Failed,Invalid password
+2026-12-25 09:02:00,admin,4771,198.51.100.25,Failed,Kerberos pre-authentication failure
+2026-12-25 09:03:00,admin,4625,198.51.100.25,Failed,Invalid password
+2026-12-25 09:04:00,admin,4625,198.51.100.25,Failed,Invalid password
+2026-12-25 09:05:00,admin,4771,198.51.100.25,Failed,Kerberos pre-authentication failure
+2026-12-25 09:06:00,admin,4625,198.51.100.25,Failed,Invalid password
+2026-12-25 09:07:00,admin,4625,198.51.100.25,Failed,Invalid password
+2026-12-25 09:08:00,admin,4625,198.51.100.25,Failed,Invalid password
+2026-12-25 09:09:00,admin,4771,198.51.100.25,Failed,Kerberos pre-authentication failure
+2026-12-25 09:10:00,admin,4625,198.51.100.25,Failed,Invalid password
+2026-12-25 09:11:00,admin,4625,198.51.100.25,Failed,Invalid password
+2026-12-25 09:12:00,admin,4625,198.51.100.25,Success,Successful authentication after repeated failures
+2026-12-25 09:15:00,analyst,4625,203.0.113.40,Failed,Invalid password
+2026-12-25 09:16:00,analyst,4625,203.0.113.40,Failed,Invalid password
+2026-12-25 09:17:00,analyst,4625,203.0.113.40,Failed,Invalid password

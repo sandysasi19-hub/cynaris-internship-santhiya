@@ -1,0 +1,13 @@
+timestamp,username,department,action,file_name,file_size_mb,destination_ip,status
+2026-12-25 09:15:00,alex,Finance,File_Access,quarterly_report.xlsx,5,10.0.0.10,Success
+2026-12-25 10:30:00,alex,Finance,File_Download,finance_records.csv,12,10.0.0.10,Success
+2026-12-25 11:45:00,jordan,HR,File_Access,employee_list.xlsx,8,10.0.0.15,Success
+2026-12-25 18:45:00,alex,Finance,File_Transfer,customer_database.csv,850,203.0.113.50,Success
+2026-12-25 19:10:00,alex,Finance,File_Transfer,financial_archive.zip,1200,203.0.113.50,Success
+2026-12-25 20:30:00,alex,Finance,File_Download,payroll_records.xlsx,450,203.0.113.50,Success
+2026-12-25 14:20:00,jordan,HR,File_Access,policy_document.pdf,3,10.0.0.15,Success
+2026-12-25 22:15:00,morgan,IT,File_Access,system_backup.zip,600,203.0.113.60,Success
+2026-12-25 09:30:00,taylor,Sales,File_Access,sales_report.xlsx,15,10.0.0.20,Success
+2026-12-25 16:40:00,taylor,Sales,File_Download,client_contacts.csv,25,10.0.0.20,Success
+2026-12-25 23:00:00,jordan,HR,File_Transfer,employee_records.zip,700,203.0.113.70,Success
+2026-12-25 13:00:00,morgan,IT,File_Access,network_policy.pdf,4,10.0.0.30,Success
